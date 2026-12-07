@@ -1,0 +1,7 @@
+WIDTH, HEIGHT = 800, 600
+BG_COLOR = (20, 20, 20) 
+TEXT_COLOR = (255, 255, 255)
+FPS = 60
+
+BUTTON_IMAGE_PATH = "button.png"
+TEXT_TEMPLATE = "Кліків: {}"

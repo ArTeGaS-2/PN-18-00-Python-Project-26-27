@@ -19,11 +19,17 @@ def main():
     # шрифт
     font = pygame.font.SysFont("arial", 16)
 
-    # зображення
+    # завантаження зображення 
     button_img = pygame.image.load(BUTTON_IMAGE_PATH).convert_alpha()
+    # масштабування
     button_img = pygame.transform.scale(button_img, (200, 200))
-
+    # розміщення
     button_rect = button_img.get_rect(center=(WIDTH // 2, HEIGHT // 2))
+
+    background_img = pygame.image.load("background.png").convert_alpha()
+    background_img = pygame.transform.scale(background_img, (WIDTH, HEIGHT))
+
+    background_rect = background_img.get_rect(center=(WIDTH // 2, HEIGHT // 2))
 
     clicks = 0
 
@@ -39,6 +45,8 @@ def main():
                     clicks += 1
 
         screen.fill(BG_COLOR)
+
+        screen.blit(background_img, background_rect)
         screen.blit(button_img, button_rect)
 
         # лічильник
