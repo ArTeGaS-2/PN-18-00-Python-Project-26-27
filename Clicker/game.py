@@ -34,4 +34,6 @@ class Game:
             # клік
             if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
                 if click_button[1].collidepoint(event.pos):
-                    clicks += 1
+                    self.clicks += 1
+                else:
+                    self.clicks -= 1
